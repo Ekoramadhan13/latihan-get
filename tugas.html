@@ -58,8 +58,13 @@
                         <p>Kondisi: ${data.current.condition.text}</p>
                         <img src="https:${data.current.condition.icon}" alt="icon cuaca">
                     `);
-
-
-
+                      },
+                error: function(xhr) {
+                    console.error(xhr);
+                    alert("Lokasi tidak ditemukan atau API error. Coba nama kota lain!");
+                }
+            });
+        });
+    </script>
 </body>
 </html>
